@@ -6,9 +6,9 @@
 # Thünen Institut
 # Institut für Agrarklimaschutz
 # Junior Research Group NITROSPHERE
-# Julia 1.9.3
+# Julia 1.13.4
 # 18.11.2014
-# Last Edit: 22.09.2023
+# Last Edit: 12.12.2026
 
 "# ghg_read(source::String,verbose::Bool,filetype::String)
 
