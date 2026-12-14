@@ -208,11 +208,11 @@ function ghg_read(source::String;verbose::Bool=false,filetype::String="primary",
 		end
 	end
 	close(fid)
-	#if Sys.iswindows()
-	#	# Garbage collection ensures the temporary file is closed so that it can be deleted.
-	#	# Windows does not seem to close it in time whereas Linux does
-	#	GC.gc()
-	#end
+	if Sys.iswindows()
+		# Garbage collection ensures the temporary file is closed so that it can be deleted.
+		# Windows does not seem to close it in time whereas Linux does
+		GC.gc()
+	end
 	
 	##########################################################
 	##  Delete Temporary Files (until ZipFile.jl is fixed)  ##
